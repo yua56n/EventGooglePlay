@@ -1,7 +1,7 @@
 {
-  "pending": false,
-  "message": "🔔 Perubahan terdeteksi di Google Play Perks\nWaktu: 29/11/2026, 04.01.09 WIB\nURL: https://playpoints.withgoogle.com/perks/intl/ALL_id/events/\n\n➕ Baru:\n  + 9 HARI TERSISA\n  + 27 HARI TERSISA\n➖ Hilang:\n  - 10 HARI TERSISA\n  - 28 HARI TERSISA\n",
-  "offset": 144244852,
+  "pending": true,
+  "message": "🔔 Perubahan terdeteksi di Google Play Perks\nWaktu: 30/11/2026, 04.01.06 WIB\nURL: https://playpoints.withgoogle.com/perks/intl/ALL_id/events/\n\n➕ Baru:\n  + 8 HARI TERSISA\n  + 26 HARI TERSISA\n➖ Hilang:\n  - 9 HARI TERSISA\n  - 27 HARI TERSISA\n",
+  "offset": 0,
   "sentCount": 1,
-  "startedAt": 1795899670536
+  "startedAt": 1795986067466
 }
